@@ -106,7 +106,7 @@ export function CompleteFooter({offers,open,showPacket,motion,setMotion}){
     ['Platform',[['Evidence workflow','/platform'],['Shared record & features','/features'],['Accountable roles','/solutions/independent-agronomists'],['Data & permissions','/integrations'],['Trust & responsibilities','/trust'],['Explore the demo','demo']]],
     ['Evaluation',[['Who it is for','/solutions'],['Evaluation process','/evaluation'],['Measurement scorecard','/results'],['Pilot price hypotheses','/pricing'],['Request an evaluation','evaluation']]],
     ['Resources',[['Reviewer packet','packet'],['Pilot protocol','protocol'],['Research sources','sources'],['Questions & answers','/#faq'],['Why change','/why-change'],['Accessibility','accessibility']]],
-    ['Company',[['About CropEvidence','about'],['Contact & enquiries','/contact'],['Guided demo','/request-demo'],['Access help','/access-help'],['Sign in / access','access'],['Privacy & limitations','privacy'],['Concept terms','terms']]],
+    ['Company',[['About CropEvidence','about'],['Team','/team/'],['Contact & enquiries','/contact'],['Guided demo','/request-demo'],['Access help','/access-help'],['Sign in / access','access'],['Privacy & limitations','privacy'],['Concept terms','terms']]],
   ];
   const destinations={packet:'/resources/evidence-packet',protocol:'/resources/pilot-protocol',sources:'/resources/sources',accessibility:'/accessibility',about:'/company',evaluation:'/pilot',access:'/sign-in',privacy:'/legal/privacy',terms:'/legal/terms',demo:'/demo'};
   const item=(label,dest)=><a href={destinations[dest]||dest} key={label}>{label}</a>;
